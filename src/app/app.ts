@@ -1,12 +1,18 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, OnInit } from '@angular/core';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
-export class App {
-  protected readonly title = signal('AngularDOMEdisonMunoz');
+export class App implements OnInit{
+  ngOnInit() {
+    const etiqueta = document.getElementById('etiqueta-ex1');
+    if (etiqueta && etiqueta.textContent){
+      etiqueta.textContent = etiqueta.textContent.toUpperCase();
+    }
+  }
 }
+
+
