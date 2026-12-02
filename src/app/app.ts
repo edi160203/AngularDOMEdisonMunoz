@@ -12,6 +12,11 @@ export class App implements OnInit{
     if (etiqueta && etiqueta.textContent){
       etiqueta.textContent = etiqueta.textContent.toUpperCase();
     }
+
+    const urlElemento = document.getElementById('url-ex2');
+    if (urlElemento){
+      urlElemento.textContent = 'URL actual: ' + document.URL;
+    }
   }
 }
 
