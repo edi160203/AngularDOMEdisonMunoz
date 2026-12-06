@@ -1,3 +1,4 @@
+import { yellowSubmarine } from './funcions';
 import { Component, OnInit } from '@angular/core';
 
 @Component({
@@ -17,6 +18,7 @@ export class App implements OnInit{
     if (urlElemento){
       urlElemento.textContent = 'URL actual: ' + document.URL;
     }
+    yellowSubmarine('titol-ex3');
   }
 }
 
