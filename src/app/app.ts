@@ -1,5 +1,5 @@
-import { yellowSubmarine } from './funcions';
 import { Component, OnInit } from '@angular/core';
+import { yellowSubmarine, changeSize } from './funcions';
 
 @Component({
   imports: [],
@@ -19,6 +19,7 @@ export class App implements OnInit{
       urlElemento.textContent = 'URL actual: ' + document.URL;
     }
     yellowSubmarine('titol-ex3');
+    changeSize('taula-ex4', '600px', '200px');
   }
 }
 
