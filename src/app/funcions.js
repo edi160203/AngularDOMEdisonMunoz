@@ -3,7 +3,7 @@ export function yellowSubmarine(id) {
   if (element) {
     element.style.color = 'yellow';
   }
-
+}
   export function changeSize(id, ample, alt) {
     const taula = document.getElementById(id);
     if (taula) {
@@ -11,4 +11,3 @@ export function yellowSubmarine(id) {
       taula.style.height = alt;
     }
   }
-}
