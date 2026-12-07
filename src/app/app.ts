@@ -1,10 +1,10 @@
+import { showOptions } from './funcions.js';
 import { Component, OnInit } from '@angular/core';
 import { yellowSubmarine, changeSize, countWords, addImage} from './funcions';
 import { PrimerEx10 } from './primer-ex10/primer-ex10';
 import { SegonEx10 } from './segon-ex10/segon-ex10';
 import { PrimerEx11 } from './primer-ex11/primer-ex11';
 import { SegonEx11 } from './segon-ex11/segon-ex11';
-
 @Component({
   imports: [PrimerEx10, SegonEx10, PrimerEx11, SegonEx11],
   selector: 'app-root',
@@ -26,6 +26,8 @@ export class App implements OnInit{
     changeSize('taula-ex4', '600px', '200px');
     countWords('paragraf-ex6', 'resultat-ex6')
     addImage('imatge-ex7', '/ex7.png', 'Imatge de prova per a l’exercici 7');
+    // Exercici 8
+    showOptions('llista', 'resultat8');
   }
 }
 
