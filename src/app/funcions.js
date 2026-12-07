@@ -39,3 +39,18 @@ export function addImage(id, src, alt = 'Imatge afegida des del DOM') {
     contenidor.appendChild(img);
   }
 }
+// Exercici 8
+export function showOptions(idLlista, idResultat) {
+  const llista = document.getElementById(idLlista);
+  const resultat = document.getElementById(idResultat);
+
+  if (llista && resultat) {
+    let text = '';
+
+    for (let i = 0; i < llista.options.length; i++) {
+      text += llista.options[i].value + ' ';
+    }
+
+    resultat.textContent = text;
+  }
+}
