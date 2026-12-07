@@ -27,3 +27,15 @@ export function countWords(idParagraf, idResultat) {
     console.log('Nombre de paraules:', total);
   }
 }
+
+export function addImage(id, src, alt = 'Imatge afegida des del DOM') {
+  const contenidor = document.getElementById(id);
+  if (contenidor) {
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = alt;
+    img.style.maxWidth = '300px';
+    img.style.display = 'block';
+    contenidor.appendChild(img);
+  }
+}

@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { yellowSubmarine, changeSize, countWords} from './funcions';
+import { yellowSubmarine, changeSize, countWords, addImage} from './funcions';
 
 @Component({
   imports: [],
@@ -21,6 +21,7 @@ export class App implements OnInit{
     yellowSubmarine('titol-ex3');
     changeSize('taula-ex4', '600px', '200px');
     countWords('paragraf-ex6', 'resultat-ex6')
+    addImage('imatge-ex7', '/ex7.png', 'Imatge de prova per a l’exercici 7');
   }
 }
 
