@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { yellowSubmarine, changeSize, countWords, addImage} from './funcions';
+import { yellowSubmarine, changeSize, countWords, addImage, exercici8 } from './funcions';
 import { PrimerEx10 } from './primer-ex10/primer-ex10';
 import { SegonEx10 } from './segon-ex10/segon-ex10';
 import { PrimerEx11 } from './primer-ex11/primer-ex11';
@@ -26,7 +26,6 @@ export class App implements OnInit{
     changeSize('taula-ex4', '600px', '200px');
     countWords('paragraf-ex6', 'resultat-ex6')
     addImage('imatge-ex7', '/ex7.png', 'Imatge de prova per a l’exercici 7');
+    exercici8();
   }
 }
-
-
