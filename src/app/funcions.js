@@ -39,3 +39,16 @@ export function addImage(id, src, alt = 'Imatge afegida des del DOM') {
     contenidor.appendChild(img);
   }
 }
+export function exercici8() {
+  var llista = document.getElementById('videojocs');
+  var opcions = llista.getElementsByTagName('option');
+  var resultat = document.getElementById('resultatJocs');
+  var text = '';
+  for (var i = 0; i < opcions.length; i++) {
+    text = text + opcions[i].innerHTML + ' ';
+  }
+  resultat.innerHTML = text;
+}
+
+
+
